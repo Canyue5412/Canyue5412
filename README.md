@@ -28,7 +28,7 @@
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | [**MagicTray**](https://github.com/Canyue5412/MagicTray) | `C#` `WinForms` `rclone` `WinFsp` | Windows 手机 FTP 挂载与电脑文件增量备份托盘工具（支持断点/部分成功确认与失败重试） |
-| [**Vulkan-Viewer-QtPorject**](https://github.com/Canyue5412/Vulkan-Viewer-QtPorject) | `C++` `Qt` `Vulkan` `CMake` | 基于 Qt + Vulkan 搭建的桌面端 3D 可视化工业软件框架探索 |
+| [**Vulkan-Viewer-QtProject**](https://github.com/Canyue5412/Vulkan-Viewer-QtProject) | `C++` `Qt` `Vulkan` `CMake` | 基于 Qt + Vulkan 搭建的桌面端 3D 可视化工业软件框架探索 |
 | [**VulkanWindows**](https://github.com/Canyue5412/VulkanWindows) | `C++` `Vulkan` `GLSL` | Windows 平台 Vulkan 现代图形渲染管线实践（Uniform Buffer、着色器与纹理加载） |
 | [**HuffmanTree-Compression**](https://github.com/Canyue5412/HuffmanTree-Compression) | `Java` `C` `Algorithm` | 基于哈夫曼编码的二进制文件无损压缩与解压实现（Java & C 双语言版本） |
 
